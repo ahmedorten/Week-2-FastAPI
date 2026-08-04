@@ -111,6 +111,6 @@ Throughout this workspace, the following core backend concepts were explored and
 
 ### Documentation Files
 
-- [FastAPI Key Concepts](file:///d:/01. Projects/AI Workspace/Week-2-Python/docs/fastapi-notes.md)
-- [Express (Node.js) vs. FastAPI (Python) Comparison](file:///d:/01. Projects/AI Workspace/Week-2-Python/docs/node-vs-fastapi.md)
-- [Week 2 Project Summary](file:///d:/01. Projects/AI Workspace/Week-2-Python/docs/week-2-summary.md)
+- [FastAPI Key Concepts](docs/fastapi-notes.md)
+- [Express (Node.js) vs. FastAPI (Python) Comparison](docs/node-vs-fastapi.md)
+- [Week 2 Project Summary](docs/week-2-summary.md)
